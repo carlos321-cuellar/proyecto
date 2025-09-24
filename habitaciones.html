@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Gema · Habitaciones</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand-dark:#08324A; --brand:#0A4F74; --brand-light:#6EC1E4;
+      --bg-soft:#f4f7fb; --radius:16px;
+      --shadow:0 10px 24px rgba(0,0,0,.10); --shadow-soft:0 6px 16px rgba(0,0,0,.08);
+    }
+    body{ background: var(--bg-soft); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif; color:#1d2b36;}
+    .navbar{ background: linear-gradient(90deg, var(--brand-dark), var(--brand)); }
+    .navbar .nav-link{ color:#eaf6ff; opacity:.9; } .navbar .nav-link:hover{ opacity:1; }
+    .brand-badge{ letter-spacing:.5px; font-weight:700; color:#fff; }
+    .section-head{ background:#fff; border-radius: var(--radius); box-shadow: var(--shadow-soft); }
+    .section-title{ color: var(--brand-dark); font-weight:800; text-transform: uppercase; letter-spacing:.5px; }
+    .room-card{
+      background:#fff; border:0; border-radius: var(--radius); overflow:hidden; box-shadow: var(--shadow-soft);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .room-card:hover{ transform: translateY(-4px); box-shadow: var(--shadow); }
+    .room-img{ height: 240px; object-fit: cover; }
+    .price-chip{ border-radius: 999px; background:#e9f6fd; color: var(--brand); padding:.35rem .7rem; font-weight:600; }
+    footer{ background: linear-gradient(90deg, var(--brand-dark), var(--brand)); color:#cfe9f8; }
+    .container-narrow{max-width:1080px;}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container container-narrow">
+      <a class="navbar-brand brand-badge" href="inicio.html">🏨 Hotel Gema</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="habitaciones.html">Habitaciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservas.html">Reservas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="py-4">
+    <div class="container container-narrow">
+      <div class="section-head p-4">
+        <h1 class="section-title m-0">Nuestras Habitaciones</h1>
+        <p class="text-secondary mt-2 mb-0">Comodidad esencial, ambiente cuidado y precios transparentes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRID -->
+  <main class="pb-5">
+    <div class="container container-narrow">
+      <div class="row g-4">
+        <!-- Individual -->
+        <div class="col-md-4">
+          <article class="room-card h-100">
+            <img class="w-100 room-img" src="individual.jpg" alt="Habitación Individual">
+            <div class="p-3">
+              <h5 class="fw-bold mb-1">Habitación Individual</h5>
+              <p class="mb-2 text-secondary">Desayuno, Wi-Fi, TV y aire acondicionado.</p>
+              <div class="d-flex gap-2">
+                <span class="price-chip">Dormitorio: Bs. 150</span>
+                <span class="price-chip">Baño/Ducha: Bs. 50</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <!-- Matrimonial -->
+        <div class="col-md-4">
+          <article class="room-card h-100">
+            <img class="w-100 room-img" src="matrimonial.jpg" alt="Suite Matrimonial">
+            <div class="p-3">
+              <h5 class="fw-bold mb-1">Habitacion Matrimonial</h5>
+              <p class="mb-2 text-secondary">Ideal para parejas. Desayuno y Wi-Fi incluidos.</p>
+              <div class="d-flex gap-2">
+                <span class="price-chip">Dormitorio: Bs. 280</span>
+                <span class="price-chip">Baño/Ducha: Bs. 80</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <!-- Doble -->
+        <div class="col-md-4">
+          <article class="room-card h-100">
+            <img class="w-100 room-img" src="dobles.jpeg" alt="Habitación Doble">
+            <div class="p-3">
+              <h5 class="fw-bold mb-1">Habitación Doble</h5>
+              <p class="mb-2 text-secondary">Espacio cómodo para familia o grupo.</p>
+              <div class="d-flex gap-2">
+                <span class="price-chip">Dormitorio: Bs. 220</span>
+                <span class="price-chip">Baño/Ducha: Bs. 70</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a class="btn btn-lg" href="reservas.html" style="background: linear-gradient(90deg, var(--brand), var(--brand-light)); border:0; color:#052336; font-weight:700; border-radius:12px; padding:.85rem 1.2rem; box-shadow: var(--shadow-soft);">
+          Reservar una habitación
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 mt-4">
+    <div class="container container-narrow text-center">
+      <small>&copy; 2025 Hotel Gema · Llallagua</small>
+    </div>
+  </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</html>
